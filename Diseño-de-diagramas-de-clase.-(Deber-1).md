@@ -1,1 +1,1 @@
-#[Diagrama.](file:///C:/Users/USUARIO/Downloads/Diagrama%20en%20blanco.pdf)
+# [Diagrama.](https://www.lucidchart.com/documents/view/4af6dc5a-1188-43bc-b2b0-0e966bcac7d8/0_0)
