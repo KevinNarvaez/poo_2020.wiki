@@ -44,9 +44,14 @@
 
 > ***Tamaño y posición del componente***
 
-> Dimension getSize(); Devuelve la anchura y altura del componente como un objeto de la clase Dimension, que tiene como > > campos: width (anchura) y heigth (altura).
+> Dimension getSize(); Devuelve la anchura y altura del componente como un objeto de la clase Dimension, que tiene como campos: width (anchura) y heigth (altura).
+
+
 > void setSize(int ancho, int largo); Establece la anchura y altura del componente.
+
+
 > Dimension getPreferredSize(); Devuelve el tamaño que este componente debería tener.
+
 
 > ***Componentes.***
 
