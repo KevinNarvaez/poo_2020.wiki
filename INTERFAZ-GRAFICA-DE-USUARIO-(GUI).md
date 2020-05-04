@@ -72,10 +72,20 @@
 
 > Los objetos JComponent pueden ser contenedores al ser una clase que desciende de
 Container que es la clase de los objetos contenedores de AWT. Swing posee algunos contenedores especiales. Algunos son:
+
+
 >  JWindow. Representa un panel de ventana sin bordes ni elementos visibles.
+
+
  > JFrame. Objeto que representa una ventana típica con bordes, botones de cerrar, etc.
+
+
  > JPanel. Es la clase utilizada como contenedor genérico para agrupar componentes.
+
+
 >  JDialog. Clase que genera un cuadro de diálogo.
+
+
  > JApplet. Contenedor que agrupa componentes que serán mostrados en un navegador.
 
 
