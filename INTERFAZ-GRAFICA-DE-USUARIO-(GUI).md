@@ -17,14 +17,14 @@
 ***-¿Cuales son los elementos basicos para trabajar con GUI en Java?***
 
 
-> ***Las JFC ***(Java Foundation Classes) son parte de la API de Java compuesto por clases que sirven para crear interfaces gráficas visuales para las aplicaciones y applets de Java.
+> ***Las JFC *** (Java Foundation Classes) son parte de la API de Java compuesto por clases que sirven para crear interfaces gráficas visuales para las aplicaciones y applets de Java.
 
  
 
 > ***Las JFC contienen dos paquetes gráficos:*** AWT y Swing.
 
 
-> ***AWT ***presenta componentes pesados, que en cada plataforma sólo pueden tener una representación determinada. Está disponible desde la versión 1.1 del JDK como java.awt.
+> ***AWT *** presenta componentes pesados, que en cada plataforma sólo pueden tener una representación determinada. Está disponible desde la versión 1.1 del JDK como java.awt.
 
 
 > ***Swing*** presenta componentes ligeros, que pueden tomar diferente aspecto y comportamiento pues lo toman de una biblioteca de clases.
