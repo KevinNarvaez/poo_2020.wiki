@@ -1,1 +1,1 @@
-[.](https://www.lucidchart.com/documents/view/7decf000-424f-4cb6-886f-7f5a7a1852ec/0_0)
+[Diagrama 4](https://www.lucidchart.com/documents/view/7decf000-424f-4cb6-886f-7f5a7a1852ec/0_0)
