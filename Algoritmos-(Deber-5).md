@@ -94,6 +94,7 @@
 2.ANLALISIS DEL PROBLEMA:
 
 
+
 	a.Detectar objetos -> Articulo
 	b.Entradas -> costo
 				cantidad
@@ -162,7 +163,8 @@
 	  Elaborar un algoritmo que lea los datos de un estudiante (nombre y tres calificaciones parciales) 
 	  e imprima el nombre y la calificación final de acuerdo a lo siguiente: para aprobar el curso debe 
 	  tener 70 o más en cada una de las tres calificaciones, la calificación final será el promedio. 
-	  En caso de haber reprobado uno o más exámenes ordinarios, la calificación final será NA (No Acreditado). 
+	  En caso de haber reprobado uno o más exámenes ordinarios, la calificación final será NA (No Acreditado).
+ 
 
 
 2.ANLALISIS DEL PROBLEMA:
@@ -180,6 +182,8 @@
 				calificacion_final="NA (No Acreditado)"
 	
 	d.Salidas ->Presentar: nombre, calificacion_final
+
+
 3.DISEÑO DEL PROGRAMA
 
 
@@ -255,6 +259,11 @@
 	  Rectángulo tiene un ángulo recto (igual a 90°)
 	  Obtusángulo tiene un ángulo obtuso (mayor que 90° pero menor 180°) 
 	  Acutángulo los tres ángulos son agudos (menor que 90°) 
+
+
+2.ANLALISIS DEL PROBLEMA:
+
+
 	a.Detectar objetos -> Triangulo
 	b.Entradas ->triangulo
 				 angulo1
@@ -338,6 +347,11 @@
 	 Para convertir a Celsius a la temperatura Fahrenheit se le resta 32 y se multiplica por 5/9.
 	 Para convertir a Kelvin, se le suma 273 a los grados Celsius. 
 	 Para convertir a Rankine a los grados Fahrenheit se le suma 460. 
+
+
+2.ANLALISIS DEL PROBLEMA:
+
+
 	a.Detectar objetos -> Temperatura
 	b.Entradas ->            tipo
 				 grado
