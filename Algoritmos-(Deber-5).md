@@ -5,7 +5,9 @@
       cual se tienen los siguientes datos: largo, ancho y precio por metro cuadrado. 
 	Si el terreno tiene más de 400 metros cuadrados se hace un descuento de 10 %.
 
+
 2.ANLALISIS DEL PROBLEMA:
+
 
 
 	a.Detectar objetos -> Terreno
