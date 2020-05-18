@@ -373,7 +373,11 @@
 				 kelvin=celsius+273
 	
 	d.Salidas ->Presentar:
+
+
 3.DISEÑO DEL PROGRAMA
+
+
 		a. Diagrama de clases
 		b.Algoritmo:
 			ALGORITMO PARA CONVERCIONES DE TEMPERATURAS
