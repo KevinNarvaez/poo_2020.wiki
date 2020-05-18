@@ -2,39 +2,24 @@
 
 
 	Elaborar un algoritmo para calcular e imprimir el precio de un terreno del
-
-        cual se tienen los siguientes datos: largo, ancho y precio por metro cuadrado. 
-
+      cual se tienen los siguientes datos: largo, ancho y precio por metro cuadrado. 
 	Si el terreno tiene más de 400 metros cuadrados se hace un descuento de 10 %.
-
 
 2.ANLALISIS DEL PROBLEMA:
 
 
 	a.Detectar objetos -> Terreno
-
-	b.Entradas -> precio
-
+	b.Entradas ->           precio
 				largo
-
 				ancho
-
 				tamaño
-
 				precio_m
-
 				des
-
 	c.Procesos -> tamaño=largo*ancho
-
 				precio=precio_m*tamaño
-
 				des=precio_m*tamaño*0.10 
-
 				precio=precio_m*tamaño*-des
-
 	d.Salidas ->Presentar: precio
-
 
 3.DISEÑO DEL PROGRAMA
 
