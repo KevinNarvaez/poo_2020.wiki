@@ -82,10 +82,16 @@
 
 
 1.PLANTEAMIENTO DEL PROBLEMA:
+
+
 	 Elaborar un algoritmo que imprima el costo de un pedido de un  artículo del cual se tiene la 
 	 descripción, la cantidad pedida y el precio unitario. Si la cantidad pedida excede de 50 unidades,
 	 se hace un descuento de 15%. 
+
+
 2.ANLALISIS DEL PROBLEMA:
+
+
 	a.Detectar objetos -> Articulo
 	b.Entradas -> costo
 				cantidad
@@ -95,7 +101,11 @@
 				des=precio_u*cantidad*0.15
 				costo=precio_u*cantidad*-des
 	d.Salidas ->Presentar: costo
+
+
 3.DISEÑO DEL PROGRAMA
+
+
 		a. Diagrama de clases
 		b.Algoritmo:
 			ALGORITMO CLACULAR COSTO DE UN PEDIDO DE ARTICULO
@@ -145,11 +155,17 @@
 
 
 1.PLANTEAMIENTO DEL PROBLEMA:
+
+
 	  Elaborar un algoritmo que lea los datos de un estudiante (nombre y tres calificaciones parciales) 
 	  e imprima el nombre y la calificación final de acuerdo a lo siguiente: para aprobar el curso debe 
 	  tener 70 o más en cada una de las tres calificaciones, la calificación final será el promedio. 
 	  En caso de haber reprobado uno o más exámenes ordinarios, la calificación final será NA (No Acreditado). 
+
+
 2.ANLALISIS DEL PROBLEMA:
+
+
 	a.Detectar objetos -> Estudiante
 	b.Entradas ->nombre
 				 calificacion1
@@ -163,6 +179,8 @@
 	
 	d.Salidas ->Presentar: nombre, calificacion_final
 3.DISEÑO DEL PROGRAMA
+
+
 		a. Diagrama de clases
 		b.Algoritmo:
 			ALGORITMO CLACULAR DAROS DE UN ESTUDIANTE
@@ -229,6 +247,8 @@
 
 
 1.PLANTEAMIENTO DEL PROBLEMA:
+
+
 	  De acuerdo con la clase de sus ángulos, los triángulos se clasifican en: 
 	  Rectángulo tiene un ángulo recto (igual a 90°)
 	  Obtusángulo tiene un ángulo obtuso (mayor que 90° pero menor 180°) 
@@ -244,6 +264,8 @@
 	
 	d.Salidas ->Presentar:triangulo
 3.DISEÑO DEL PROGRAMA
+
+
 		a. Diagrama de clases
 		b.Algoritmo:
 			ALGORITMO CLACULAR CLASIFICACION DE LOS TRIANGULOS
@@ -304,6 +326,8 @@
 
 
  1.PLANTEAMIENTO DEL PROBLEMA:
+
+
 	 Elaborar un algoritmo que permita hacer conversiones de temperaturas entre grados Fahrenheit,
 	 Celsius, Kelvin y Rankine. Primero debe preguntar qué tipo de grados quiere convertir. Por ejemplo:
 	 si se le indica que se desea convertir una temperatura en grados Fahrenheit, debe leer la cantidad de
@@ -313,10 +337,24 @@
 	 Para convertir a Kelvin, se le suma 273 a los grados Celsius. 
 	 Para convertir a Rankine a los grados Fahrenheit se le suma 460. 
 	a.Detectar objetos -> Temperatura
-	b.Entradas ->tipo
+	b.Entradas ->            tipo
 				 grado
-				
-	c.Procesos ->
+                                 fahrenheit
+				 celsiuis
+                                 kelvin
+                                 rankine
+	c.Procesos ->            celsius=grado-32*5/9
+		                 kelvin=celsius+273
+			         rankine=grado+460
+                                 fahrenheit=grado+32*9.5
+				 kelvin=grado+273
+			         rankine=fahrenheit+460
+                                 celsius=grado-273
+			         fahrenheit=grado+32*9/5
+				 rankine=fahrenheit+460
+                                 fahrenheit=grado-460
+			         celsius=fahrenheit-32*5/9
+				 kelvin=celsius+273
 	
 	d.Salidas ->Presentar:
 3.DISEÑO DEL PROGRAMA
@@ -347,21 +385,21 @@
 							rankine=grado+460
 						fin si entonces
 						si (tipo=2)entonces//Celsius
-						fahrenheit=grado+32*9.5
-						kelvin=grado+273
-						rankine=fahrenheit+460
+						         fahrenheit=grado+32*9.5
+						         kelvin=grado+273
+						         rankine=fahrenheit+460
 							
 						fin si
 						si(tipo=3)entonces//Kelvin
-						celsius=grado-273
-						fahrenheit=grado+32*9/5
-						rankine=fahrenheit+460
+						         celsius=grado-273
+						         fahrenheit=grado+32*9/5
+						         rankine=fahrenheit+460
 							
 						fin si
 						si (tipo=4)entonces//Rankine
-						fahrenheit=grado-460
-						celsius=fahrenheit-32*5/9
-						kelvin=celsius+273
+						        fahrenheit=grado-460
+						        celsius=fahrenheit-32*5/9
+						        kelvin=celsius+273
 							
 						fin si 
 					Fin Metodo convertidor
